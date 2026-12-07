@@ -1,0 +1,5 @@
+track1.txt|1. Boss Duel [165]|165
+track2.txt|2. Crimson [140]|140
+track3.txt|3. Temple [120]|120
+track4.txt|4. Shrine [90]|90
+track5.txt|5. Calm [60]|60
